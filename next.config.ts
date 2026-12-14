@@ -5,6 +5,7 @@ const BACKEND_URL = process.env.BACKEND_URL ?? "http://localhost:3000";
 const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
+  agentRules: false,
   turbopack: {
     rules: {
       "*.css": {
