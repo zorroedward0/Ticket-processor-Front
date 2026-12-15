@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   agentRules: false,
+  experimental: { proxyTimeout: 120000 },
   turbopack: {
     rules: {
       "*.css": {
